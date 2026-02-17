@@ -1,0 +1,17 @@
+{
+  "agent_name": "Writing Assistant Agent",
+  "agent_id": "69943d0e5dca99aa68ba4923",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "enhanced_text": {
+      "type": "string",
+      "description": "The enhanced version of the selected text"
+    },
+    "action_performed": {
+      "type": "string",
+      "description": "The action that was performed: improve, expand, summarize, or rephrase"
+    }
+  }
+}

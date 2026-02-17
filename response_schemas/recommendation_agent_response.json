@@ -1,0 +1,34 @@
+{
+  "agent_name": "Recommendation Agent",
+  "agent_id": "69943ce25dca99aa68ba4921",
+  "description": "Analyzes user reading history, followed topics, and engagement signals to generate a ranked list of personalized article recommendations with relevance context.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "recommendations": [
+      {
+        "title": "string",
+        "excerpt": "string",
+        "topic": "string",
+        "author_name": "string",
+        "read_time": "string",
+        "clap_count": "number",
+        "relevance_reason": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "recommendations": [
+      {
+        "title": "Article title",
+        "excerpt": "1-2 sentence article excerpt",
+        "topic": "Article topic/category",
+        "author_name": "Author display name",
+        "read_time": "Estimated read time like 5 min read",
+        "clap_count": 0,
+        "relevance_reason": "Brief reason why this was recommended"
+      }
+    ]
+  }
+}

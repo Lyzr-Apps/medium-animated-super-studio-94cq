@@ -1,0 +1,23 @@
+{
+  "agents": {
+    "writing_assistant": {
+      "agent_id": "69943d0e5dca99aa68ba4923",
+      "name": "Writing Assistant Agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5"
+    },
+    "recommendation": {
+      "agent_id": "69943ce25dca99aa68ba4921",
+      "name": "Recommendation Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "social_share": {
+      "agent_id": "69943cfe1760060125c0956e",
+      "name": "Social Share Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "has_twitter_tool": true
+    }
+  }
+}

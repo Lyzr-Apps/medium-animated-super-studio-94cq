@@ -1,0 +1,20 @@
+{
+  "agent_name": "Social Share Agent",
+  "agent_id": "69943cfe1760060125c0956e",
+  "description": "Generates a compelling tweet-length social snippet from article content and posts it to Twitter upon user approval.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "tweet_text": "string",
+    "character_count": "number",
+    "posted": "boolean",
+    "post_status": "string"
+  },
+  "example_response": {
+    "tweet_text": "The generated or posted tweet text",
+    "character_count": 0,
+    "posted": false,
+    "post_status": "Status message about the post action"
+  }
+}

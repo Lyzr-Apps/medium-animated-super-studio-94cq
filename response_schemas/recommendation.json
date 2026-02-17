@@ -1,0 +1,43 @@
+{
+  "agent_name": "Recommendation Agent",
+  "agent_id": "69943ce25dca99aa68ba4921",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "recommendations": {
+      "type": "array",
+      "description": "List of 6 recommended articles",
+      "items": {
+        "title": {
+          "type": "string",
+          "description": "Article title"
+        },
+        "excerpt": {
+          "type": "string",
+          "description": "1-2 sentence article excerpt"
+        },
+        "topic": {
+          "type": "string",
+          "description": "Article topic/category"
+        },
+        "author_name": {
+          "type": "string",
+          "description": "Author display name"
+        },
+        "read_time": {
+          "type": "string",
+          "description": "Estimated read time like 5 min read"
+        },
+        "clap_count": {
+          "type": "number",
+          "description": "Number of claps/likes"
+        },
+        "relevance_reason": {
+          "type": "string",
+          "description": "Brief reason why this was recommended"
+        }
+      }
+    }
+  }
+}

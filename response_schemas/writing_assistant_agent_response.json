@@ -1,0 +1,16 @@
+{
+  "agent_name": "Writing Assistant Agent",
+  "agent_id": "69943d0e5dca99aa68ba4923",
+  "description": "Processes selected article text to improve, expand, summarize, or rephrase it. Returns enhanced content inline within the editor.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "enhanced_text": "string",
+    "action_performed": "string"
+  },
+  "example_response": {
+    "enhanced_text": "The enhanced version of the selected text",
+    "action_performed": "The action that was performed: improve, expand, summarize, or rephrase"
+  }
+}

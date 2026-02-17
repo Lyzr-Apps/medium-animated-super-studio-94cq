@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Action", "nodeCategory": "input"},
+    {"id": "writing_assistant_agent", "type": "Agent", "label": "Writing Assistant Agent", "nodeCategory": "agent"},
+    {"id": "recommendation_agent", "type": "Agent", "label": "Recommendation Agent", "nodeCategory": "agent"},
+    {"id": "social_share_agent", "type": "Agent", "label": "Social Share Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Response Output", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "writing_assistant_agent"},
+    {"source": "input_node", "target": "recommendation_agent"},
+    {"source": "input_node", "target": "social_share_agent"},
+    {"source": "writing_assistant_agent", "target": "output_node"},
+    {"source": "recommendation_agent", "target": "output_node"},
+    {"source": "social_share_agent", "target": "output_node"}
+  ]
+}
